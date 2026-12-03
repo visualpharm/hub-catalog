@@ -28,7 +28,7 @@
       "type": "plugin",
       "source": {
         "github": "visualpharm/hub-proactivity",
-        "sha": "525f8af37d0956a32ee1cbe7b3117f62828ca641"
+        "sha": "7db81c630c759ddf298b647677844634dbf76a2d"
       },
       "description": "Сам разбирает входящие Inbox: внутреннее поручает сессиям, на рутину отвечает, остальное — одним сообщением на дело и пунктом в To-do.",
       "category": "work",
