@@ -11,7 +11,7 @@
       "type": "plugin",
       "source": {
         "github": "visualpharm/hub-plugin-teams",
-        "sha": "70d0fb79279f33bb4cbe240368fa1c1a78609c8a"
+        "sha": "487048059563a4c1ab2d8c081f72b2f7ecd2dd80"
       },
       "description": "Вкладка Inbox: входящие, которые ждут ответа, в одном списке — Microsoft Teams, WhatsApp, почта.",
       "category": "work",
